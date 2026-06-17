@@ -1,0 +1,23 @@
+{
+  "name": "lista-de-contatos",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Fabio Flauzino",
+  "main": "src/server.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "node --import=tsx --watch ./src/server.ts"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "helmet": "^8.2.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.9.3",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
